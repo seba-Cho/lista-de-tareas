@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>To-do list</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+   <div class="contenedor">
+    <h1 id="titulo">Lista de Tareas</h1>
+
+    <!-- Entrada de texto -->
+    <div class="top-bar">
+        <input type="text" placeholder="Escribe tu tarea aquí" id="nombreInput">
+        <input type="date" id="fechaInput">
+        <input type="button" value="Agregar Tarea" id="addTaskButton" onclick="tareas.agregar()">
+    </div>
+    <div>
+    <input type="button" value="Eliminar todas las tareas" id="clearAllButton" onclick="tareas.eliminarTodas()">
+    <input type="button" value="Marcar todas como completadas" id="completeAllButton"
+        onclick="tareas.marcarCompletadas()">
+    </div>
+
+    <p id="error"></p>
+
+
+    <div id="principal">
+        <!-- Botones extra -->
+        <div id="filtros">
+        <button id="btnProgreso" onclick="tareas.mostrarEnProgreso()">Mostrar en progreso</button>
+        <button id="btnMostrarTodas" onclick="tareas.mostrarTodas()">Mostrar todas</button>
+        <button id="btnCompletadas" onclick="tareas.mostrarCompletadas()">Mostrar completadas</button>
+        <button id="btnVencidas" onclick="tareas.mostrarVencidas()">Mostrar vencidas</button>
+        <button id="btnExportar" onclick="tareas.exportarTareas()">Exportar CSV</button>
+        </div>
+        
+        <!-- Contenedor de lista -->
+        <div id="tareas"> <ul id="tareasContenedor"></ul> </div>       
+ </div>
+
+ <p id="mensaje">
+     Hola este es mi primer proyecto, se trata de una pagina web que te ayude a ti como usuario a organizar mejor las tareas de forma sencilla, donde puedes hacer un buen uso del tiempo para no olvidar nada importante, espero que te guste y te sea de utilidad, cualquier sugerencia o comentario es bienvenido, gracias por visitar mi pagina.
+ </p>
+</div>
+
+
+    <!-- Script externo -->
+    <script src="script.js"></script>
+</body>
+
+</html>
